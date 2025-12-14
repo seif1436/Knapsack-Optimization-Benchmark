@@ -37,7 +37,10 @@ After running the simulation for **200 Epochs** with **100 Population Size** ove
 * **Libraries:** `Mealpy`, `NumPy`, `Pandas`, `Matplotlib`, `Seaborn`.
 * **Technique:** Thresholding Mechanism (`x > 0.5 ? 1 : 0`) for binary conversion.
 * **Constraint Handling:** Smart Penalty Function to penalize infeasible solutions without discarding them.
+Colab-Link
+* https://colab.research.google.com/drive/11t-QL4LdiZT6Do0SVLL0vDP3RliatyJ3#scrollTo=K55CfbDnsmnR
 
 ## 👨‍💻 Author
 **Seif El-Din Mohamed**
+
 * Backend Developer | .NET Stack
